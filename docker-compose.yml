@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  xdigit-service:
+    build: .           
+    image: xdigit-server:latest
+ 
+    ports:
+      - "8000:8000"
+
+  xdigit-session:
+    build: . 
+    image: xdigit-session:latest
+     ports:
+      - "8001:8000"
+
+ xdigit-message:
+    build: .       
+    image: xdigit-message:latest
+    ports:
+      - "8002:8000"

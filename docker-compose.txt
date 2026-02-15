@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  xdigit-service:
+    build: .            # Path to the directory containing your Dockerfile
+    image: xdigit-server:latest
+ # Optional: Name the resulting image for later use
+    ports:
+      - "8000:8000"
+  xdigit-session:
+    build: .            # Path to the directory containing your Dockerfile
+    image: xdigit-session:latest
+ # Optional: Name the resulting image for later use
+    ports:
+      - "8001:8000"
+ xdigit-message:
+    build: .            # Path to the directory containing your Dockerfile
+    image: xdigit-message:latest
+ # Optional: Name the resulting image for later use
+    ports:
+      - "8002:8000"
